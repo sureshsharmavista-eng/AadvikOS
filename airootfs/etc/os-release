@@ -1,0 +1,8 @@
+NAME="AadvikOS"
+PRETTY_NAME="AadvikOS"
+ID=aadvikos
+ID_LIKE=arch
+BUILD_ID=rolling
+ANSI_COLOR="38;2;70;150;255"
+IMAGE_ID=aadvikos
+IMAGE_VERSION=2026.12.12

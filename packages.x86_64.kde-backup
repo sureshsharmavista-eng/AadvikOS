@@ -1,0 +1,22 @@
+# AadvikOS KDE Desktop
+plasma-desktop
+plasma-nm
+plasma-pa
+sddm
+dolphin
+konsole
+ark
+kate
+firefox
+networkmanager
+pipewire
+pipewire-alsa
+pipewire-pulse
+wireplumber
+xorg-server
+xorg-xwayland
+mesa
+vulkan-intel
+intel-media-driver
+xdg-user-dirs
+xdg-utils
